@@ -86,4 +86,4 @@ Then download the dataset from Kaggle, update the `path` variable in the noteboo
 
 ## Links
 
-- [Notebook on Kaggle]([PUT-YOUR-KAGGLE-NOTEBOOK-LINK-HER](https://www.kaggle.com/code/basmalaelshewamy/how-long-do-customers-stay-modelling-saas-subscri))
+- [Notebook on Kaggle]((https://www.kaggle.com/code/basmalaelshewamy/how-long-do-customers-stay-modelling-saas-subscri))
